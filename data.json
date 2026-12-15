@@ -1,5 +1,5 @@
 {
-  "updated_at": "December 07, 2026",
+  "updated_at": "December 15, 2026",
   "zip": "98075",
   "city": "Sammamish, WA",
   "home_type": "Single Family Residential",
@@ -9,8 +9,8 @@
   "mom_pct": -0.76,
   "months_inventory": null,
   "avg_dom": null,
-  "list_to_sale": 101.0,
-  "pct_sold_above_list": 21.2,
+  "list_to_sale": 100.9,
+  "pct_sold_above_list": 18.9,
   "new_listings": null,
   "monthly_prices": [
     {
@@ -162,22 +162,22 @@
       "note": "Peak competition"
     },
     "summer": {
-      "score": 3,
+      "score": 4,
       "label": "Seller market",
       "note": "Still competitive"
     },
     "fall": {
-      "score": 6,
+      "score": 7,
       "label": "Balanced/buyer-lean",
       "note": "Less competition"
     },
     "winter": {
-      "score": 6,
+      "score": 8,
       "label": "Buyer-friendly",
       "note": "Motivated sellers"
     }
   },
-  "fall_2026_score": 6,
+  "fall_2026_score": 7,
   "spring_2026_score": 3,
   "recommended_season": "fall",
   "data_source": "Zillow ZHVI zip 98075 + Seattle metro indicators",
