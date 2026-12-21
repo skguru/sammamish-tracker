@@ -1,160 +1,155 @@
 {
-  "updated_at": "December 15, 2026",
+  "updated_at": "December 21, 2026",
   "zip": "98075",
   "city": "Sammamish, WA",
   "home_type": "Single Family Residential",
   "price_range": "$1.25M \u2013 $2.0M",
-  "median_price": 1674356,
-  "yoy_pct": -5.3,
-  "mom_pct": -0.76,
+  "median_price": 1653839,
+  "yoy_pct": -6.3,
+  "mom_pct": -1.02,
   "months_inventory": null,
   "avg_dom": null,
   "list_to_sale": 100.9,
-  "pct_sold_above_list": 18.9,
+  "pct_sold_above_list": 20.2,
   "new_listings": null,
   "monthly_prices": [
     {
-      "month": "Sep '25",
-      "value": 1767692.36
-    },
-    {
       "month": "Oct '25",
-      "value": 1767498.68
+      "value": 1763888.44
     },
     {
       "month": "Nov '25",
-      "value": 1768664.1
+      "value": 1765051.48
     },
     {
       "month": "Dec '25",
-      "value": 1766963.85
+      "value": 1763354.7
     },
     {
       "month": "Jan '26",
-      "value": 1764056.31
+      "value": 1760453.1
     },
     {
       "month": "Feb '26",
-      "value": 1758313.48
+      "value": 1754722.0
     },
     {
       "month": "Mar '26",
-      "value": 1749555.12
+      "value": 1745981.53
     },
     {
       "month": "Apr '26",
-      "value": 1737270.42
+      "value": 1733721.92
     },
     {
       "month": "May '26",
-      "value": 1721611.4
+      "value": 1718094.88
     },
     {
       "month": "Jun '26",
-      "value": 1709766.96
+      "value": 1706274.64
     },
     {
       "month": "Jul '26",
-      "value": 1699955.18
+      "value": 1696482.9
     },
     {
       "month": "Aug '26",
-      "value": 1695071.59
+      "value": 1691609.28
     },
     {
       "month": "Sep '26",
-      "value": 1687195.15
+      "value": 1683748.94
     },
     {
       "month": "Oct '26",
-      "value": 1674356.19
+      "value": 1670936.2
+    },
+    {
+      "month": "Nov '26",
+      "value": 1653838.78
     }
   ],
   "price_with_forecast": [
     {
-      "month": "Sep '25",
-      "price": 1767692,
-      "type": "actual"
-    },
-    {
       "month": "Oct '25",
-      "price": 1767499,
+      "price": 1763888,
       "type": "actual"
     },
     {
       "month": "Nov '25",
-      "price": 1768664,
+      "price": 1765051,
       "type": "actual"
     },
     {
       "month": "Dec '25",
-      "price": 1766964,
+      "price": 1763355,
       "type": "actual"
     },
     {
       "month": "Jan '26",
-      "price": 1764056,
+      "price": 1760453,
       "type": "actual"
     },
     {
       "month": "Feb '26",
-      "price": 1758313,
+      "price": 1754722,
       "type": "actual"
     },
     {
       "month": "Mar '26",
-      "price": 1749555,
+      "price": 1745982,
       "type": "actual"
     },
     {
       "month": "Apr '26",
-      "price": 1737270,
+      "price": 1733722,
       "type": "actual"
     },
     {
       "month": "May '26",
-      "price": 1721611,
+      "price": 1718095,
       "type": "actual"
     },
     {
       "month": "Jun '26",
-      "price": 1709767,
+      "price": 1706275,
       "type": "actual"
     },
     {
       "month": "Jul '26",
-      "price": 1699955,
+      "price": 1696483,
       "type": "actual"
     },
     {
       "month": "Aug '26",
-      "price": 1695072,
+      "price": 1691609,
       "type": "actual"
     },
     {
       "month": "Sep '26",
-      "price": 1687195,
+      "price": 1683749,
       "type": "actual"
     },
     {
       "month": "Oct '26",
-      "price": 1674356,
+      "price": 1670936,
       "type": "actual"
     },
     {
       "month": "Nov '26",
-      "price": 1643771,
-      "type": "forecast"
+      "price": 1653839,
+      "type": "actual"
     },
     {
       "month": "Dec '26",
-      "price": 1615151,
+      "price": 1625043,
       "type": "forecast"
     }
   ],
-  "fall_2026_predicted_price": 1643771,
+  "fall_2026_predicted_price": null,
   "spring_2026_predicted_price": null,
-  "fall_price_delta_pct": -1.8,
+  "fall_price_delta_pct": null,
   "seasonal_scores": {
     "spring": {
       "score": 3,
@@ -162,22 +157,22 @@
       "note": "Peak competition"
     },
     "summer": {
-      "score": 4,
+      "score": 3,
       "label": "Seller market",
       "note": "Still competitive"
     },
     "fall": {
-      "score": 7,
+      "score": 6,
       "label": "Balanced/buyer-lean",
       "note": "Less competition"
     },
     "winter": {
-      "score": 8,
+      "score": 6,
       "label": "Buyer-friendly",
       "note": "Motivated sellers"
     }
   },
-  "fall_2026_score": 7,
+  "fall_2026_score": 6,
   "spring_2026_score": 3,
   "recommended_season": "fall",
   "data_source": "Zillow ZHVI zip 98075 + Seattle metro indicators",
